@@ -61,5 +61,5 @@ An AI-powered developer platform for debugging and reusable technical knowledge,
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/amr-7amrhany/)
-- [Portfolio](https://amr-hany-portfolio.vercel.app)
+- [Portfolio](https://portfolio-prot-sage.vercel.app/)
 - Email: 7amrhany@gmail.com
