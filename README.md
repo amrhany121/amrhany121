@@ -1,104 +1,65 @@
-# Hi, I'm Amr Hany 👋
+# Hi, I'm Amr Hany
 
-### Backend Developer | .NET | C# | ASP.NET Core
+### Full Stack .NET Developer | ASP.NET Core · EF Core · SQL Server
 
-I'm a **Computer Science student and Backend Developer** focused on building reliable and maintainable backend applications using the **.NET ecosystem**.
+![.NET](https://img.shields.io/badge/.NET-0F766E?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-0F766E?style=flat-square&logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-0F766E?style=flat-square&logo=csharp&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-0F766E?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-0F766E?style=flat-square&logo=javascript&logoColor=white)
 
-I enjoy designing APIs, working with databases, implementing business logic, and writing clean, structured code.
+## About
 
-Currently, I'm focused on strengthening my skills in **backend development, software architecture, and system design**.
+I'm a Computer Science student and backend-focused developer from Egypt, building reliable, maintainable web applications with the .NET ecosystem. I enjoy designing APIs, working with databases, implementing business logic, and writing clean, structured code.
 
----
+I'm currently contributing to **DevPilot AI** as part of a Full Stack .NET team, and I'm open to internships, freelance work, and collaboration.
 
-## 👨‍💻 About Me
+## Services
 
-* 🎓 Computer Science Student
-* 💻 Backend Developer — **.NET**
-* ⚡ Building backend applications with **C# & ASP.NET Core**
-* 🗄️ Working with **SQL Server & Entity Framework Core**
-* 🔐 Interested in **Authentication, Authorization & API Security**
-* 🧩 Practicing **OOP, SOLID & Clean Code**
-* 🏗️ Learning **Software Architecture & System Design**
-* 📈 Continuously improving my backend engineering skills
-* 🎯 Working toward becoming a professional **Backend Software Engineer**
+- Web Development
+- Web Design
+- SaaS Development
+- Database Development
 
----
+## Featured Project
 
-## 🛠️ Tech Stack
+### [DevPilot AI](https://github.com/ma-abouzaeid/DevPilot-AI)
 
-### Backend
+An AI-powered developer platform for debugging and reusable technical knowledge, built with my team using **ASP.NET Core (.NET 9), Clean Architecture, Entity Framework Core, SQL Server**, and an **HTML, CSS, and JavaScript** frontend.
 
-![C#](https://img.shields.io/badge/C%23-181717?style=flat-square\&logo=csharp\&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-181717?style=flat-square\&logo=dotnet\&logoColor=white)
-![Entity Framework Core](https://img.shields.io/badge/Entity%20Framework%20Core-181717?style=flat-square\&logo=dotnet\&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-181717?style=flat-square\&logo=postman\&logoColor=white)
+[Live demo](https://devpilot-ai-tawny.vercel.app)
 
-### Database
+## Selected Projects
 
-![SQL Server](https://img.shields.io/badge/SQL%20Server-181717?style=flat-square\&logo=microsoftsqlserver\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-181717?style=flat-square\&logo=mysql\&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-181717?style=flat-square\&logo=mongodb\&logoColor=white)
+| Project | Description |
+| --- | --- |
+| [SaaS Clinic System](https://github.com/amrhany121/SaaS-Clinic-System) | SaaS clinic management system built with ASP.NET Core, EF Core, and SQL Server. |
+| [Accounting System](https://github.com/amrhany121/AccountingSystem) | Accounting system built with ASP.NET Core and C#, structured with controllers, services, DTOs, and data models. |
+| [LibraCore](https://github.com/amrhany121/LibraCore) | Full-stack library management system built with Node.js, Express, MongoDB, and React. |
+| [Bookstore Pro Manager](https://github.com/amrhany121/Bookstore-Pro-Manager) | Library management system built with ASP.NET Core MVC and EF Core, with a Bootstrap UI. |
+| [MedLink](https://github.com/amrhany121/Medlink) | Clinic management frontend built with React, TypeScript, Vite, and Tailwind CSS. |
+| [Smart Market JS](https://github.com/amrhany121/Smart-Market-JS) | Inventory management system built with vanilla JavaScript and Local Storage. |
 
-### Tools
+## Tech Stack
 
-![Git](https://img.shields.io/badge/Git-181717?style=flat-square\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-181717?style=flat-square\&logo=visualstudio\&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-181717?style=flat-square\&logo=postman\&logoColor=white)
+**Backend:** C#, ASP.NET Core, REST APIs, JWT Authentication
 
+**Database:** SQL Server, Entity Framework Core, MySQL, MongoDB
 
-## 🔧 Backend Knowledge
+**Frontend:** HTML, CSS, JavaScript, React, TypeScript
 
-* RESTful API Development
-* ASP.NET Core
-* Entity Framework Core
-* LINQ
-* SQL & Database Design
-* CRUD Operations
-* Authentication & Authorization
-* JWT
-* API Security
-* OOP & SOLID Principles
-* Database Migrations
-* Git & GitHub
-* Clean Code
-* Software Architecture
-* System Design
+**Tools:** Git, GitHub, Visual Studio, VS Code, Postman, Swagger
 
----
+**Practices:** OOP, SOLID, Clean Code, Clean Architecture
 
-## 📌 What I Build
+## Currently Learning
 
-I focus on building backend systems that include:
+- Software architecture and system design
+- Advanced Entity Framework Core
+- Authentication, authorization, and API security
 
-* 🔹 RESTful APIs
-* 🔹 Database-driven applications
-* 🔹 Authentication & Authorization
-* 🔹 Business Logic & Data Access
-* 🔹 CRUD-based systems
-* 🔹 Secure API integrations
-* 🔹 Maintainable backend architectures
+## Connect
 
----
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amrhany121&theme=github-dark&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-## 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://github.com/amrhany121">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/amr-hany-61a927313">
-    <img src="https://img.shields.io/badge/LinkedIn-181717?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
----
-
-![Profile Views](https://komarev.com/ghpvc/?username=amrhany121\&style=flat-square)
+- [LinkedIn](https://www.linkedin.com/in/amr-7amrhany/)
+- [Portfolio](https://amr-hany-portfolio.vercel.app)
+- Email: 7amrhany@gmail.com
